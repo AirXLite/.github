@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 96 320 320" width="320" height="320">
+  <!-- AirX icon (owner, 2026-12-15): the A of the AirXlite logos (website amber, shiny) with the earlier icon's glow, in amber -->
+  <defs>
+    <linearGradient id="lit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf68"/><stop offset=".55" stop-color="#ffbd3a"/><stop offset="1" stop-color="#ffa812"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8ab2a"/><stop offset=".55" stop-color="#e39200"/><stop offset="1" stop-color="#b06c00"/></linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".38" stop-color="#fff" stop-opacity=".1"/><stop offset=".48" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="1" y2="1"><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".37" stop-color="#fff" stop-opacity=".6"/><stop offset=".43" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3d1" stop-opacity=".55"/><stop offset=".7" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#ffb020" flood-opacity="0.35"/>
+    </filter>
+    <mask id="slot" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="white"/>
+      <rect x="212" y="300" width="88" height="22" rx="11" fill="black"/>
+    </mask>
+  </defs>
+  <!-- transparent background: no rect -->
+  <g filter="url(#lift)" mask="url(#slot)">
+    <path d="M256 132 L150 380 L214 380 L256 280 Z" fill="url(#lit)"/>
+    <path d="M256 132 L362 380 L298 380 L256 280 Z" fill="url(#shade)"/>
+    <path d="M256 132 L150 380 L214 380 L256 280 L298 380 L362 380 Z" fill="url(#gloss)"/>
+    <path d="M256 132 L150 380 L214 380 L256 280 L298 380 L362 380 Z" fill="url(#streak)"/>
+    <path d="M256 140 L256 278" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  </g>
+</svg>
